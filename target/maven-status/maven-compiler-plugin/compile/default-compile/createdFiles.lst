@@ -1,0 +1,17 @@
+com/miniledger/domain/Metrics.class
+com/miniledger/fx/FixedExchangeRateProvider.class
+com/miniledger/validation/ValidationResult.class
+com/miniledger/fx/FixedExchangeRateProvider$RateKey.class
+com/miniledger/processing/LedgerProcessor$TotalKey.class
+com/miniledger/validation/TransactionValidator.class
+com/miniledger/domain/RawTransactionRow.class
+com/miniledger/processing/LedgerProcessor.class
+com/miniledger/application/CsvLedgerApplication.class
+com/miniledger/Main.class
+com/miniledger/reporting/ReportRenderer.class
+com/miniledger/service/ExchangeRateProvider.class
+com/miniledger/domain/AccountDailyTotal.class
+com/miniledger/domain/DeadLetterEntry.class
+com/miniledger/csv/CsvTransactionReader.class
+com/miniledger/domain/Transaction.class
+com/miniledger/domain/ProcessingReport.class

@@ -1,0 +1,6 @@
+txn_id,account_id,timestamp,amount,currency,merchant,category
+r1,A3,2026-04-28T08:00:00Z,250.00,USD,Booking,travel
+r2,A3,2026-04-28T09:15:00Z,-30.00,CHF,Bank,fees
+r3,A4,2026-04-29T10:45:00Z,40.00,EUR,Shell,transport
+r4,A4,2026-04-29T14:20:00Z,-10.00,GBP,Store,refund
+r5,A5,2026-04-29T15:00:00Z,75.50,CHF,Lidl,groceries

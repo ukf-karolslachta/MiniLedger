@@ -1,0 +1,6 @@
+txn_id,account_id,timestamp,amount,currency,merchant,category
+x1,B1,2026-04-28T08:45:00Z,90.00,USD,Amazon,office
+x2,B1,2026-04-28T12:00:00Z,35.00,CHF,Coffee Fellows,meals
+x3,B2,2026-04-29T09:10:00Z,150.00,EUR,Hotel,travel
+x4,B2,2026-04-29T12:25:00Z,-25.00,CHF,Hotel,refund
+x5,B3,2026-04-29T17:30:00Z,55.00,CHF,Taxi,transport

@@ -1,0 +1,3 @@
+com/miniledger/processing/LedgerProcessorTest.class
+com/miniledger/validation/TransactionValidatorTest.class
+com/miniledger/application/CsvLedgerApplicationTest.class

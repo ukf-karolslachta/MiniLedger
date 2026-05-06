@@ -1,0 +1,7 @@
+txn_id,account_id,timestamp,amount,currency,merchant,category
+t1,A1,2026-04-28T10:15:00Z,100.00,USD,Amazon,retail
+t2,A1,2026-04-28T11:00:00Z,50.00,CHF,Coop,groceries
+t3,A2,2026-04-29T09:30:00Z,80.00,EUR,UBS,banking
+t4,A2,2026-04-29T12:00:00Z,12.00,GBP,Tesco,retail
+t5,,2026-04-29T12:10:00Z,10.00,CHF,Migros,groceries
+t6,A1,2026-04-28T12:30:00Z,0,CHF,Coop,groceries

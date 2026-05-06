@@ -1,0 +1,15 @@
+/Users/karolslachta/developmnet/MiniLedger/src/main/java/com/miniledger/Main.java
+/Users/karolslachta/developmnet/MiniLedger/src/main/java/com/miniledger/application/CsvLedgerApplication.java
+/Users/karolslachta/developmnet/MiniLedger/src/main/java/com/miniledger/csv/CsvTransactionReader.java
+/Users/karolslachta/developmnet/MiniLedger/src/main/java/com/miniledger/domain/AccountDailyTotal.java
+/Users/karolslachta/developmnet/MiniLedger/src/main/java/com/miniledger/domain/DeadLetterEntry.java
+/Users/karolslachta/developmnet/MiniLedger/src/main/java/com/miniledger/domain/Metrics.java
+/Users/karolslachta/developmnet/MiniLedger/src/main/java/com/miniledger/domain/ProcessingReport.java
+/Users/karolslachta/developmnet/MiniLedger/src/main/java/com/miniledger/domain/RawTransactionRow.java
+/Users/karolslachta/developmnet/MiniLedger/src/main/java/com/miniledger/domain/Transaction.java
+/Users/karolslachta/developmnet/MiniLedger/src/main/java/com/miniledger/fx/FixedExchangeRateProvider.java
+/Users/karolslachta/developmnet/MiniLedger/src/main/java/com/miniledger/processing/LedgerProcessor.java
+/Users/karolslachta/developmnet/MiniLedger/src/main/java/com/miniledger/reporting/ReportRenderer.java
+/Users/karolslachta/developmnet/MiniLedger/src/main/java/com/miniledger/service/ExchangeRateProvider.java
+/Users/karolslachta/developmnet/MiniLedger/src/main/java/com/miniledger/validation/TransactionValidator.java
+/Users/karolslachta/developmnet/MiniLedger/src/main/java/com/miniledger/validation/ValidationResult.java

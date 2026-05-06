@@ -1,0 +1,7 @@
+txn_id,account_id,timestamp,amount,currency,merchant,category
+m1,A7,2026-04-28T07:30:00Z,120.00,USD,Apple,electronics
+m2,A7,2026-04-28T08:00:00Z,0,CHF,Cafe,food
+m3,,2026-04-29T09:00:00Z,95.00,EUR,Train,travel
+m4,A8,2026-04-29T11:00:00Z,15.00,GBP,Tesco,retail
+m5,A8,wrong-date,10.00,CHF,Metro,transport
+m6,A9,2026-04-29T16:40:00Z,-20.00,CHF,Bank,fees
